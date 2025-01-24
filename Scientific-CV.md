@@ -70,8 +70,7 @@ departments, & suppliers
 * Western Greenland 3 weeks, snowcrab- and cod assessment
 
 ### Education
-2022 - 2025 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; MSC OCEAN ENGINEERING, OCEANOGRAPHY,
-TEHCNICAL UNIVERSITY OF DENMARK
+2022 - 2025 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; MSc. Ocean Engineering, Oceanography, Technical University of Denmark
 
 > Knowledge gained in fields of:
 * Physical-, chemical-, and biological oceanography
@@ -81,8 +80,8 @@ TEHCNICAL UNIVERSITY OF DENMARK
 * Innovation and sustainability in engineering
 * Mangement of aquatic resources incl. genomic methods
 
-2018 - 2021 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; BSC BIOMEDICAL ENGINEERING,
-TEHCNICAL UNIVERSITY OF DENMARK
+2018 - 2021 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; BSc. Biomedical Engineering, 
+Technical University of Denmark
 > Knowledge gained in fields of:
 * Advanced mathematics and modelling
 * Human- and cellular biology
