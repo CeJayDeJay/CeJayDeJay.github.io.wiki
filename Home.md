@@ -1,4 +1,4 @@
 Welcome to the CeJayDeJay.github.io wiki!
 
 I use this as my personal website for showcasing my CV and art works. 
-![frontpage](https://github.com/user-attachments/assets/e55ba9da-1bce-4954-856f-6da37e5c6d53)
+![Group 253](https://github.com/user-attachments/assets/5ae00861-d30c-434f-8ed6-11e75fcf1230)
