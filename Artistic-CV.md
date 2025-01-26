@@ -52,8 +52,8 @@ From 2016-2017 I was involved in working for the Danish artist Kirstine Roepstor
 
 #### Paintings
 <div style="display: flex; gap: 10px;">
-  <img src="https://github.com/user-attachments/assets/004d9135-296c-417d-af76-4596f97623b9" alt="IMG_2131 - Kopi" width="400">
-  <img src="https://github.com/user-attachments/assets/f1fb62b0-bb17-45d3-b0a5-1bb422928a94" alt="IMG_8454 - Kopi" width="400">
-  <img src="https://github.com/user-attachments/assets/46133f22-cedd-4fa7-9af6-963fe9e807c8" alt="IMG_8457 - Kopi" width="800">
+  <img src="https://github.com/user-attachments/assets/46133f22-cedd-4fa7-9af6-963fe9e807c8" alt="IMG_8457 - Kopi" width="400" height = "600">
+  <img src="https://github.com/user-attachments/assets/f1fb62b0-bb17-45d3-b0a5-1bb422928a94" alt="IMG_8454 - Kopi" width="400" height = "600">
+  <img src="https://github.com/user-attachments/assets/004d9135-296c-417d-af76-4596f97623b9" alt="IMG_2131 - Kopi" width="800">
 </div>
 
