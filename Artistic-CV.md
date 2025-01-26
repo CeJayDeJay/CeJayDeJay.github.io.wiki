@@ -18,13 +18,13 @@ From 2016-2017 I was involved in working for the Danish artist Kirstine Roepstor
 </div>
 
 <div style="display: flex; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/c1dfdf96-045f-46c9-bc9c-e85ef0bf2347" alt="1 jpeg - Kopi" width="550">
-<img src="https://github.com/user-attachments/assets/bab78216-67bd-47dd-b11d-ddf4e387755e" alt="IMG_8528 - Kopi" width="450">
+<img src="https://github.com/user-attachments/assets/c1dfdf96-045f-46c9-bc9c-e85ef0bf2347" alt="1 jpeg - Kopi" width="500">
+<img src="https://github.com/user-attachments/assets/bab78216-67bd-47dd-b11d-ddf4e387755e" alt="IMG_8528 - Kopi" width="400">
 </div>
 
 <div style="display: flex; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/245ee0e6-4d17-4157-ba3a-c3e962a6b382" alt="1 jpeg - Kopi" width="400">
-<img src="https://github.com/user-attachments/assets/470c4133-2f9b-48a9-9722-8c4db592d2d9" alt="2 jpeg - Kopi" width="400">
+<img src="https://github.com/user-attachments/assets/119fc56c-4687-4f27-926a-274845c97a26" alt="1 jpeg - Kopi" width="400" height = "680">
+<img src="https://github.com/user-attachments/assets/cdf5a704-4135-4bfe-bcbb-58d744aecd02" alt="2 jpeg - Kopi" width="400" height = "680">
 </div>
 
 <div style="display: flex; gap: 10px;">
@@ -32,23 +32,13 @@ From 2016-2017 I was involved in working for the Danish artist Kirstine Roepstor
 </div>
 
 <div style="display: flex; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/edbecf98-b019-46f7-ad4d-4b860d963a6a" alt="IMG_8420 - Kopi" width="350">
-<img src="https://github.com/user-attachments/assets/9082186d-887f-44cf-a177-3d0e71c53f3c" alt="IMG_8426 - Kopi" width="350">
-<img src="https://github.com/user-attachments/assets/3d86d7e9-f3e7-487e-8222-ed5a2bdc921b" alt="IMG_8428 - Kopi" width="350">
-<img src="https://github.com/user-attachments/assets/340cc84e-6f6c-46c7-adc9-e13060fb60b6" alt="IMG_8421 - Kopi" width="350">
-<img src="https://github.com/user-attachments/assets/ed5e8f34-28f0-4970-9761-1df246a1d058" alt="IMG_8427 - Kopi" width="350">
-<img src="https://github.com/user-attachments/assets/430077e3-14fd-4f8b-8a02-6ef0b9afa7b5" alt="IMG_8430 - Kopi" width="350">
+<img src="https://github.com/user-attachments/assets/edbecf98-b019-46f7-ad4d-4b860d963a6a" alt="IMG_8420 - Kopi" width="400" height = "550">
+<img src="https://github.com/user-attachments/assets/340cc84e-6f6c-46c7-adc9-e13060fb60b6" alt="IMG_8421 - Kopi" width="400" height = "550">
+<img src="https://github.com/user-attachments/assets/9082186d-887f-44cf-a177-3d0e71c53f3c" alt="IMG_8426 - Kopi" width="400" height = "600">
+<img src="https://github.com/user-attachments/assets/ed5e8f34-28f0-4970-9761-1df246a1d058" alt="IMG_8427 - Kopi" width="400" height = "600">
+<img src="https://github.com/user-attachments/assets/3d86d7e9-f3e7-487e-8222-ed5a2bdc921b" alt="IMG_8428 - Kopi" width="400" height = "600">
+<img src="https://github.com/user-attachments/assets/430077e3-14fd-4f8b-8a02-6ef0b9afa7b5" alt="IMG_8430 - Kopi" width="400" height = "600">
 </div>
-
-<div style="display: flex; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/edbecf98-b019-46f7-ad4d-4b860d963a6a" alt="IMG_8420 - Kopi" width="400">
-<img src="https://github.com/user-attachments/assets/340cc84e-6f6c-46c7-adc9-e13060fb60b6" alt="IMG_8421 - Kopi" width="400">
-<img src="https://github.com/user-attachments/assets/9082186d-887f-44cf-a177-3d0e71c53f3c" alt="IMG_8426 - Kopi" width="400">
-<img src="https://github.com/user-attachments/assets/ed5e8f34-28f0-4970-9761-1df246a1d058" alt="IMG_8427 - Kopi" width="400">
-<img src="https://github.com/user-attachments/assets/3d86d7e9-f3e7-487e-8222-ed5a2bdc921b" alt="IMG_8428 - Kopi" width="400">
-<img src="https://github.com/user-attachments/assets/430077e3-14fd-4f8b-8a02-6ef0b9afa7b5" alt="IMG_8430 - Kopi" width="400">
-</div>
-
 
 #### Collages
 
