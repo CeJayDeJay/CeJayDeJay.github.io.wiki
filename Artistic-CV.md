@@ -13,7 +13,7 @@ From 2016-2017 I was involved in working for the Danish artist Kirstine Roepstor
 
 <div style="display: flex; gap: 10px;">
 <img src="https://github.com/user-attachments/assets/f466aa87-f04f-420c-a532-6287d8e435f2" alt="1 jpeg - Kopi" width="450" >
-<img src="https://github.com/user-attachments/assets/04d65534-bf62-4d16-806d-1f0265e60cd5" alt="2 jpeg - Kopi" width="350" >
+<img src="https://github.com/user-attachments/assets/04d65534-bf62-4d16-806d-1f0265e60cd5" alt="2 jpeg - Kopi" width="400" >
 <img src="https://github.com/user-attachments/assets/1c0e2afa-94fa-46c5-944c-d3b5b57e0210" alt="3 jpeg - Kopi" width="650" >
 </div>
 
