@@ -53,7 +53,7 @@ Biological assistant
 > Tasks: Fieldwork in western- and eastern Greenland
 during taxonomic work and CTD measurements
 
-2023 - 2024 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Technical University of Denmark
+2022 - 2023 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Technical University of Denmark
 
 Student Study Advisor, Team Exchange
 > Tasks: Guidance of students, developing graphical
