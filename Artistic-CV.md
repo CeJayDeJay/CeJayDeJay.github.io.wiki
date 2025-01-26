@@ -12,19 +12,19 @@ From 2016-2017 I was involved in working for the Danish artist Kirstine Roepstor
 #### Sculptures
 
 <div style="display: flex; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/f466aa87-f04f-420c-a532-6287d8e435f2" alt="1 jpeg - Kopi" width="400">
-<img src="https://github.com/user-attachments/assets/04d65534-bf62-4d16-806d-1f0265e60cd5" alt="2 jpeg - Kopi" width="300" >
-<img src="https://github.com/user-attachments/assets/1c0e2afa-94fa-46c5-944c-d3b5b57e0210" alt="3 jpeg - Kopi" width="400" >
+<img src="https://github.com/user-attachments/assets/f466aa87-f04f-420c-a532-6287d8e435f2" alt="1 jpeg - Kopi" width="500">
+<img src="https://github.com/user-attachments/assets/04d65534-bf62-4d16-806d-1f0265e60cd5" alt="2 jpeg - Kopi" width="400" >
+<img src="https://github.com/user-attachments/assets/1c0e2afa-94fa-46c5-944c-d3b5b57e0210" alt="3 jpeg - Kopi" width="700" >
 </div>
 
 <div style="display: flex; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/c1dfdf96-045f-46c9-bc9c-e85ef0bf2347" alt="1 jpeg - Kopi" width="700">
+<img src="https://github.com/user-attachments/assets/c1dfdf96-045f-46c9-bc9c-e85ef0bf2347" alt="1 jpeg - Kopi" width="600">
 <img src="https://github.com/user-attachments/assets/bab78216-67bd-47dd-b11d-ddf4e387755e" alt="IMG_8528 - Kopi" width="500">
 </div>
 
 <div style="display: flex; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/245ee0e6-4d17-4157-ba3a-c3e962a6b382" alt="1 jpeg - Kopi" width="500">
-<img src="https://github.com/user-attachments/assets/470c4133-2f9b-48a9-9722-8c4db592d2d9" alt="2 jpeg - Kopi" width="500">
+<img src="https://github.com/user-attachments/assets/245ee0e6-4d17-4157-ba3a-c3e962a6b382" alt="1 jpeg - Kopi" width="450">
+<img src="https://github.com/user-attachments/assets/470c4133-2f9b-48a9-9722-8c4db592d2d9" alt="2 jpeg - Kopi" width="450">
 </div>
 
 <div style="display: flex; gap: 10px;">
