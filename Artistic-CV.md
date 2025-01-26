@@ -18,8 +18,8 @@ From 2016-2017 I was involved in working for the Danish artist Kirstine Roepstor
 </div>
 
 <div style="display: flex; gap: 10px;">
-<img src="https://github.com/user-attachments/assets/c1dfdf96-045f-46c9-bc9c-e85ef0bf2347" alt="1 jpeg - Kopi" width="500">
-<img src="https://github.com/user-attachments/assets/bab78216-67bd-47dd-b11d-ddf4e387755e" alt="IMG_8528 - Kopi" width="400">
+<img src="https://github.com/user-attachments/assets/c1dfdf96-045f-46c9-bc9c-e85ef0bf2347" alt="1 jpeg - Kopi" width="450">
+<img src="https://github.com/user-attachments/assets/bab78216-67bd-47dd-b11d-ddf4e387755e" alt="IMG_8528 - Kopi" width="350">
 </div>
 
 <div style="display: flex; gap: 10px;">
@@ -44,16 +44,16 @@ From 2016-2017 I was involved in working for the Danish artist Kirstine Roepstor
 
 <div style="display: flex; gap: 10px;">
 <img src="https://github.com/user-attachments/assets/67b96da6-9df7-4310-8625-55fc2b1ee23d" alt="absent existence 1" width="1200">
-<img src="https://github.com/user-attachments/assets/4841fec2-73bd-4cd3-b810-17ed3f99ef4c" alt="gloomy-amusement-1r" width="400">
-<img src="https://github.com/user-attachments/assets/02d85df2-f386-4be2-8d31-aec7ac149be1" alt="hollow depth 1" width="500">
+<img src="https://github.com/user-attachments/assets/4841fec2-73bd-4cd3-b810-17ed3f99ef4c" alt="gloomy-amusement-1r" width="350">
+<img src="https://github.com/user-attachments/assets/02d85df2-f386-4be2-8d31-aec7ac149be1" alt="hollow depth 1" width="450">
 <img src="https://github.com/user-attachments/assets/21735bf0-e989-48e2-9dbe-89ee9b00b0c4" alt="conscious oblivion" width="1000">
 </div>
 
 
 #### Paintings
 <div style="display: flex; gap: 10px;">
-  <img src="https://github.com/user-attachments/assets/004d9135-296c-417d-af76-4596f97623b9" alt="IMG_2131 - Kopi" width="800">
-  <img src="https://github.com/user-attachments/assets/f1fb62b0-bb17-45d3-b0a5-1bb422928a94" alt="IMG_8454 - Kopi" width="800">
+  <img src="https://github.com/user-attachments/assets/004d9135-296c-417d-af76-4596f97623b9" alt="IMG_2131 - Kopi" width="400">
+  <img src="https://github.com/user-attachments/assets/f1fb62b0-bb17-45d3-b0a5-1bb422928a94" alt="IMG_8454 - Kopi" width="400">
   <img src="https://github.com/user-attachments/assets/46133f22-cedd-4fa7-9af6-963fe9e807c8" alt="IMG_8457 - Kopi" width="800">
 </div>
 
