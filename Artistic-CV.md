@@ -6,7 +6,7 @@ Wood sculpturing and installation construction, Collages (mixed media), Painting
 
 The main focus for my independant work during BGK has been sculpturing, collages and paintings. In recent times I have mainly worked with digital drawing as this has been used for my scientific papers and presentations.  
 
-From 2016-2017 I was involved in working for the Danish artist Kirstine Roepstorff. Here I mainly worked with producing fabric collages and assisting in the production of larger paintworks. This work gave my insides in running an artstudio and the production of larger exhibitions, as she during this time presented Denmark at the 2017 Venice Biennale of Art.  
+From 2016-2017 I was involved in working for the Danish artist Kirstine Roepstorff. Here I mainly worked with producing fabric collages and assisting in the production of larger paintworks. This work gave my insides in running an artstudio and the production of larger exhibitions, as she during this time presented Denmark at the 2017 Venice Biennale of Art. Further I have worked together with the artist Viron Erol Vert to build Ambereum at Roskilde Festival in 2022.   
 
 ### Selected art works by media
 #### Sculptures
