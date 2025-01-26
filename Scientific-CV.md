@@ -44,8 +44,8 @@ education
 2023 - 2025 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Technical University of Denmark
 
 Student research assistant, Centre for gelatinous plankton ecology and evolution, DTU Aqua
-> Tasks: Data quality assurance, field work, literature
-research, database development, website maintenance
+> Tasks: Data quality assurance and compilation, field work, literature
+research, database development, website maintenance, zooplankton labwork, graphical illustrator
 
 2023 - 2025 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Greenland Institute of Natural Resources
 
@@ -92,3 +92,18 @@ departments, & suppliers
 * Limfjorden 1 day, zooplankton assessment
 * Eastern Greenland 3 weeks, trawl fisheries assessment
 * Western Greenland 3 weeks, snowcrab- and cod assessment
+
+### Skills 
+I master and/or have good experience with the following programs
+* Python
+* R
+* Matlab
+* Microsoft Office
+* Figma
+* QGIS
+* LaTex
+* Mural
+* Canva
+* Mike by DHI 
+* SolidWorks
+* Illustrator
