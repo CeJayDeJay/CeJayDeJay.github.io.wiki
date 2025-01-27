@@ -2,8 +2,7 @@
 
 Welcome to my github wiki-page! 
 
-I have created this wiki-page to show my CV and art works, feel free to browse and reach out. 
+Go to my Github Jekyll-based website to find my CV and selected art works. https://cejaydejay.github.io/
 
-Personal email: camilla.juul.dahl.jensen@hotmail.com
-Working email: cajuj@aqua.dtu.dk
+Feel free to browse and reach out at camilla.juul.dahl.jensen@hotmail.com
 
